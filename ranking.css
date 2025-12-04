@@ -1,0 +1,93 @@
+/* 1. Estilo para o Contêiner Principal */
+body{
+    background-image: url(./imagensranking/grant-cai-Qn98r9k8mv8-unsplash.jpg);
+    font-family: arial;
+    background-size: cover;
+   
+}
+
+h1{
+    color: white;
+    text-align: center;
+    margin-top: -0px;
+    margin-bottom: 5px;
+}
+
+.rankingcompleto {
+    /* Define o contexto para posicionamento absoluto dos filhos */
+    position: relative; 
+    /* Define a largura do painel completo */
+    width: 900px; 
+    /* Centraliza o bloco na página */
+    margin: 50px auto; 
+    /* Garante que o painel principal fique acima de todos os elementos soltos */
+    z-index: 10; 
+}
+
+/* 2. Corrigindo o Fundo (Rectangle 3.png) */
+.fundo {
+    width: 900px;  
+    height: auto;
+    /* Posição absoluta para que ele NÃO interfira no posicionamento dos outros elementos */
+    position: absolute;
+    margin-top: -100px;
+    top: 0;
+    left: 0;
+    /* Coloca o fundo atrás dos outros elementos */
+    z-index: 1;
+}
+
+/* 3. Posicionando as Medalhas */
+.medalhas {
+    position: absolute;
+    top: -10px; /* Ajuste a distância do topo (como você tinha no margin-top) */
+    left: 50px; /* Ajuste a posição horizontal dentro do rankingcompleto */
+    display: flex;
+    flex-direction: column;
+    width: 50px;
+    gap: 30px; /* Aumentei o gap para dar mais espaço */
+    z-index: 2;
+}
+
+/* 4. Posicionando os Usuários (Bonequinhos) */
+.usuarios {
+    position: absolute;
+    top: -10px; /* Ajuste para alinhar com as medalhas */
+    left: 120px; /* Ajuste a distância da esquerda */
+    display: flex; /* Adicionei display: flex para organizar os ícones */
+    flex-direction: column;
+    width: 50px;
+    gap: 30px; /* Ajuste para alinhar com as medalhas */
+    z-index: 2;
+}
+
+/* 5. Estilo para os Parágrafos (Nomes dos Jogadores) */
+p {
+    display: flex;
+    flex-direction: column;
+    color: white;
+    background-color: #0D397B;
+    border-radius: 10px;
+    /* Reduz o margin-top para aproximar do elemento anterior */
+    margin-top: 20px; 
+    margin-left: 200px;
+    margin-right: 250px;
+    padding: 15px;
+    margin-bottom: 30px;
+    z-index: 2;
+    /* Remove a largura excessiva se for o caso */
+    width: 560px; 
+  font-family: "Space Mono", ;
+    font-weight: 700;
+    font-style: normal;
+}
+/* 6. Corrigindo o 1º Parágrafo (Nome do Jogador 1) */
+.um {
+    /* REMOVE o margin-top negativo excessivo e usa o que está em p{} */
+    margin-top: 140px; /* Valor ajustado para começar logo abaixo do topo do ranking */
+}
+
+.oceanovivo{
+    margin-top: 20px;
+    margin-left:1150px;
+}

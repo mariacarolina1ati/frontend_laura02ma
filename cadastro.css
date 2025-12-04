@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+    
+}
+
+body {
+    background: url("Gemini_Generated_Image_mcdfpfmcdfpfmcdf 1.png") no-repeat center center/cover;
+    overflow: hidden;
+   
+}
+
+
+.container {
+    display: flex;
+    justify-content: flex-end;
+    height: 100vh;
+
+}
+
+
+.painel {
+   
+    margin-left: 800px;
+    width: 500px;
+    padding: 170px 90px;
+    background: rgba(0, 0, 0, 0.55); 
+    border-radius: 20px;
+    color: white;
+    text-align: left;
+    height: 100%;
+}
+
+
+
+
+.logo{
+      position: absolute;
+    top: 30px;
+    right: 0;
+    width: 50%;
+    left: 1180px;
+    
+    
+    
+}
+
+
+
+
+h1 {
+    color: white;
+    text-align: center;
+    font-size: 30px;
+    margin-top: -20px;
+    margin-bottom: 35px;
+    font-weight: 600;
+}
+
+
+label {
+    display: block;
+    margin-bottom: -10px;
+    font-size: 13px;
+   color: #A9A9A9;
+   
+}
+
+input {
+    width: 100%;
+    padding: 20px 10px;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #a1a1a1;
+    color: white;
+    outline: none;
+    font-size: 14px;  
+    margin-top: 25px;   
+}
+
+.nome {
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.email{
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+
+.senha{
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.confirmar{
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+
+::placeholder{
+
+    
+}
+
+input:focus {
+    border-bottom: 1px solid #fff;
+}
+
+
+button {
+       margin: 100px 75px;
+    width: 60%;
+    padding: 5px;
+    background-color: #1f6f8b;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+    cursor: pointer;
+
+}
+
+button:hover {
+    background: #39aac0;
+}

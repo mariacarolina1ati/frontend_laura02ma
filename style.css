@@ -1,0 +1,112 @@
+
+
+
+body {
+    margin: 0;
+    padding: 0;
+   min-height: 100vh;
+    background-image: url(./Gemini_Generated_Image_mcdfpfmcdfpfmcdf\ 1.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Inter', sans-serif;
+    overflow: hidden;
+}
+
+
+
+.logincompleto {
+
+    margin-left: 800px;
+    width: 380px;
+    padding: 170px 90px;
+    background: rgba(0, 0, 0, 0.55); /* Transparência escura */
+    border-radius: 20px;
+    color: white;
+    text-align: left;
+    height: 100%;
+}
+
+
+.logincompleto img {
+    
+    position: absolute;
+    top: 30px;
+    right: 0;
+   
+
+   
+}
+
+
+.logincompleto h2 {
+    text-align: center;
+    font-size: 45px;
+    margin-bottom: 40px;
+   bottom: 100px;
+}
+
+
+.logincompleto label {
+    display: block;
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid #fff;
+    background: transparent;
+    color: #A9A9A9;
+    font-size: 16px;
+    padding: 8px 2px;
+    outline: none;
+    margin-bottom: 30px;
+}
+
+
+.options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: -20px;
+    margin-bottom: 40px;
+}
+
+.options label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.options a {
+    font-size: 14px;
+    color: #ddd;
+    text-decoration: none;
+}
+
+button {
+
+    margin: 100px 75px;
+    width: 60%;
+    padding: 5px;
+    background-color: #1f6f8b;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #195a70;
+}
+
+
+
