@@ -21,7 +21,7 @@ async function signIn() {
         senha
     }
     
-    const response = await fetch("https://backend-laura02ma.vercel.app/login", {
+    const response = await fetch("https://backend-laura02ma-84f1-qgw62sdvf-maria-carolinas-projects.vercel.app/login", {
         method: "POST",
         headers: {
             "Content-Type": "application/json"
